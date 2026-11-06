@@ -29,7 +29,7 @@ function ha_publish_workflow_get_updater() {
     require_once $puc_file;
 
     $update_checker = \YahnisElsts\PluginUpdateChecker\v5\PucFactory::buildUpdateChecker(
-        'https://github.com/mystryx1337/ha-publish-workflow/',
+        'https://github.com/alexhaio/ha-publish-workflow/',
         __FILE__,
         'ha-publish-workflow'
     );
