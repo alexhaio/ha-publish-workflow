@@ -59,7 +59,7 @@ class Plugin {
 	 * Initialize modules and register hooks.
 	 */
 	private function __construct() {
-		add_action( 'init', array( $this, 'load_textdomain' ), 1 );
+		add_filter( 'lang_dir_for_domain', array( $this, 'filter_lang_dir_for_domain' ), 10, 3 );
 
 		$this->settings = new Settings();
 		$this->workflow = new Workflow();
@@ -71,14 +71,21 @@ class Plugin {
 	}
 
 	/**
-	 * Load plugin textdomain from bundled /languages directory.
+	 * Point WordPress 6.6+ JIT translation loader to the bundled /languages directory.
+	 *
+	 * @param string|false $path   Resolved language directory path or false.
+	 * @param string       $domain Text domain.
+	 * @param string       $locale Locale slug.
+	 * @return string|false
 	 */
-	public function load_textdomain() {
-		load_plugin_textdomain(
-			'ha-publish-workflow',
-			false,
-			dirname( plugin_basename( HA_PUBLISH_WORKFLOW_FILE ) ) . '/languages'
-		);
+	public function filter_lang_dir_for_domain( $path, $domain, $locale ) {
+		unset( $locale );
+
+		if ( 'ha-publish-workflow' === $domain ) {
+			return HA_PUBLISH_WORKFLOW_DIR . 'languages/';
+		}
+
+		return $path;
 	}
 
 	/**

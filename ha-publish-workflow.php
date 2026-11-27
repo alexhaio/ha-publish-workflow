@@ -4,7 +4,7 @@
  * Plugin URI:        https://github.com/alexhaio/ha-publish-workflow
  * Description:       Capability-based publish workflow that restricts specific categories/terms and triggers review notification emails.
  * Version:           1.7.2
- * Requires at least: 6.5
+ * Requires at least: 6.6
  * Requires PHP:      7.4
  * Author:            Alexander Hacker
  * Author URI:        https://seo-hacker.de

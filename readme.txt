@@ -1,7 +1,7 @@
 === HA Publish Workflow ===
 Contributors: alexhaio
 Tags: workflow, editorial, publishing, capabilities, notifications
-Requires at least: 6.5
+Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
 Stable tag: 1.7.2
