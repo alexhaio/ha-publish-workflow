@@ -1,0 +1,175 @@
+# Copyright (C) 2026 Alexander Hacker
+# This file is distributed under the GPL-3.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: HA Publish Workflow 1.7.1\n"
+"POT-Creation-Date: 2026-11-27 11:00+0100\n"
+"PO-Revision-Date: 2026-11-27 11:00+0100\n"
+"Last-Translator: Alexander Hacker\n"
+"Language-Team: German\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: ha-publish-workflow\n"
+
+#: includes/class-capabilities.php
+msgid "manage_options (Administrators)"
+msgstr "manage_options (Administratoren)"
+
+#: includes/class-capabilities.php
+msgid "edit_others_posts (Editors & Administrators)"
+msgstr "edit_others_posts (Redakteure & Administratoren)"
+
+#: includes/class-capabilities.php
+msgid "publish_pages (Editors & Administrators)"
+msgstr "publish_pages (Redakteure & Administratoren)"
+
+#: includes/class-capabilities.php
+msgid "publish_posts (Authors, Editors & Administrators)"
+msgstr "publish_posts (Autoren, Redakteure & Administratoren)"
+
+#: includes/class-capabilities.php
+msgid "edit_posts (Contributors & above)"
+msgstr "edit_posts (Mitarbeiter & höher)"
+
+#: includes/class-mailer.php
+msgid "(No Title)"
+msgstr "(Kein Titel)"
+
+#: includes/class-mailer.php
+msgid "Review Required: %s"
+msgstr "Freigabe erforderlich: %s"
+
+#: includes/class-mailer.php
+msgid "A post requires your approval before publishing."
+msgstr "Ein Beitrag erfordert deine Freigabe vor der Veröffentlichung."
+
+#: includes/class-mailer.php
+msgid "Title: %s"
+msgstr "Titel: %s"
+
+#: includes/class-mailer.php
+msgid "Author: %s"
+msgstr "Autor: %s"
+
+#: includes/class-mailer.php
+msgid "Post Type: %s"
+msgstr "Beitragstyp: %s"
+
+#: includes/class-mailer.php
+msgid "Restricted Terms: %s"
+msgstr "Eingeschränkte Terms: %s"
+
+#: includes/class-mailer.php
+msgid "You can review and publish the post here:"
+msgstr "Du kannst den Beitrag hier prüfen und veröffentlichen:"
+
+#: includes/class-settings.php
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: includes/class-settings.php
+msgid "Publish Workflow"
+msgstr "Publish Workflow"
+
+#: includes/class-settings.php
+msgid "Select a term..."
+msgstr "Term auswählen…"
+
+#: includes/class-settings.php
+msgid "Search terms or taxonomy..."
+msgstr "Terms oder Taxonomie suchen…"
+
+#: includes/class-settings.php
+msgid "Select a capability..."
+msgstr "Berechtigung (Capability) auswählen…"
+
+#: includes/class-settings.php
+msgid "Search capabilities..."
+msgstr "Capabilities suchen…"
+
+#: includes/class-settings.php
+msgid "No matches found."
+msgstr "Keine Treffer gefunden."
+
+#: includes/class-settings.php
+msgid "Clear selection"
+msgstr "Auswahl aufheben"
+
+#: includes/class-settings.php
+msgid "Please select a value."
+msgstr "Bitte einen Wert auswählen."
+
+#: includes/class-settings.php
+msgid "%d active rule"
+msgstr "%d aktive Regel"
+
+#: includes/class-settings.php
+msgid "%d active rules"
+msgstr "%d aktive Regeln"
+
+#: includes/class-settings.php
+msgid "No rules configured yet. Click \"Add New Rule\" to restrict a category or term."
+msgstr "Noch keine Regeln konfiguriert. Klicke auf „Neue Regel hinzufügen“, um eine Kategorie oder einen Term einzuschränken."
+
+#: includes/class-settings.php
+msgid "Unknown capability \"%s\" was ignored."
+msgstr "Unbekannte Capability „%s“ wurde ignoriert."
+
+#: includes/class-settings.php
+msgid "Invalid email address \"%s\" was cleared."
+msgstr "Ungültige E-Mail-Adresse „%s“ wurde geleert."
+
+#: includes/class-settings.php
+msgid "Publish Workflow Settings"
+msgstr "Publish-Workflow-Einstellungen"
+
+#: includes/class-settings.php
+msgid "Define which capability is required to publish specific categories or taxonomy terms. If a user without the required capability selects a restricted term, the post is set to \"Pending Review\" and a notification email is sent."
+msgstr "Lege fest, welche Berechtigung (Capability) zum Veröffentlichen bestimmter Kategorien oder Taxonomie-Terms erforderlich ist. Wählt ein Benutzer ohne diese Berechtigung einen eingeschränkten Term, wird der Beitrag auf „Ausstehender Review“ gesetzt und eine Benachrichtigungs-E-Mail versendet."
+
+#: includes/class-settings.php
+msgid "Add New Rule"
+msgstr "Neue Regel hinzufügen"
+
+#: includes/class-settings.php
+msgid "Term (Category / Taxonomy)"
+msgstr "Term (Kategorie / Taxonomie)"
+
+#: includes/class-settings.php
+msgid "Required Capability"
+msgstr "Erforderliche Capability"
+
+#: includes/class-settings.php
+msgid "Primary Email (Optional)"
+msgstr "Primäre E-Mail (Optional)"
+
+#: includes/class-settings.php
+msgid "Actions"
+msgstr "Aktionen"
+
+#: includes/class-settings.php
+msgid "Recommended Capabilities"
+msgstr "Empfohlene Capabilities"
+
+#: includes/class-settings.php
+msgid "All Capabilities"
+msgstr "Alle Capabilities"
+
+#: includes/class-settings.php
+msgid "Leave empty to notify all users with the selected capability."
+msgstr "Leer lassen, um alle Benutzer mit der gewählten Capability zu benachrichtigen."
+
+#: includes/class-settings.php
+msgid "Remove"
+msgstr "Entfernen"
+
+#: includes/class-workflow.php
+msgid "Notice: Due to the selected category/term(s), this post will be submitted for review upon saving:"
+msgstr "Hinweis: Aufgrund der gewählten Kategorie(n)/Term(s) wird dieser Beitrag beim Speichern zur Freigabe eingereicht:"
+
+#: includes/class-workflow.php
+msgid "\"%1$s\" (requires capability \"%2$s\")"
+msgstr "„%1$s“ (erfordert Capability „%2$s“)"

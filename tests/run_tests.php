@@ -466,6 +466,21 @@ namespace {
 	$mailer->handle_rest_after_insert( $post, new stdClass(), false );
 	assert_same( 0, count( $GLOBALS['wp_test_sent_emails'] ), 'Repeated save of pending post with same terms does not send duplicate emails' );
 
+	// 6. Localization files integrity
+	echo "\n6. Localization Files Integrity\n";
+	$lang_dir = dirname( __DIR__ ) . '/languages';
+	assert_true( file_exists( $lang_dir . '/ha-publish-workflow.pot' ), 'POT template exists' );
+	foreach ( array( 'de_DE', 'de_DE_formal' ) as $locale ) {
+		assert_true( file_exists( $lang_dir . "/ha-publish-workflow-{$locale}.po" ), "{$locale} .po exists" );
+		assert_true( file_exists( $lang_dir . "/ha-publish-workflow-{$locale}.mo" ), "{$locale} .mo exists" );
+		$l10n_file = $lang_dir . "/ha-publish-workflow-{$locale}.l10n.php";
+		assert_true( file_exists( $l10n_file ), "{$locale} .l10n.php exists" );
+		if ( file_exists( $l10n_file ) ) {
+			$l10n = include $l10n_file;
+			assert_true( is_array( $l10n ) && ! empty( $l10n['messages'] ) && count( $l10n['messages'] ) >= 40, "{$locale} .l10n.php contains all translated messages" );
+		}
+	}
+
 	echo "\nSummary: {$passed} passed, {$failed} failed.\n";
 	exit( $failed > 0 ? 1 : 0 );
 }

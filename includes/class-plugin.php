@@ -59,6 +59,8 @@ class Plugin {
 	 * Initialize modules and register hooks.
 	 */
 	private function __construct() {
+		add_action( 'init', array( $this, 'load_textdomain' ), 1 );
+
 		$this->settings = new Settings();
 		$this->workflow = new Workflow();
 		$this->mailer   = new Mailer();
@@ -66,6 +68,17 @@ class Plugin {
 		$this->settings->register();
 		$this->workflow->register();
 		$this->mailer->register();
+	}
+
+	/**
+	 * Load plugin textdomain from bundled /languages directory.
+	 */
+	public function load_textdomain() {
+		load_plugin_textdomain(
+			'ha-publish-workflow',
+			false,
+			dirname( plugin_basename( HA_PUBLISH_WORKFLOW_FILE ) ) . '/languages'
+		);
 	}
 
 	/**
