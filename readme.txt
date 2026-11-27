@@ -4,7 +4,7 @@ Tags: workflow, editorial, publishing, capabilities, notifications
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.7.0
+Stable tag: 1.7.1
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.txt
 
@@ -29,6 +29,10 @@ Features:
 3. Configure rules under Settings -> Publish Workflow.
 
 == Changelog ==
+
+= 1.7.1 =
+* Enhancement: Replace plain select dropdowns in Publish Workflow Settings with searchable, keyboard-accessible comboboxes for both Terms and Capabilities.
+* Enhancement: Add empty-state handling, live rule counter, inline validation, and helper hints on the settings screen.
 
 = 1.7.0 =
 * Fix: Defer review email notifications until after REST API `handle_terms()` completes so Gutenberg saves reliably trigger emails.
