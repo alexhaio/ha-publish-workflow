@@ -3,7 +3,7 @@
  * Plugin Name:       HA Publish Workflow
  * Plugin URI:        https://github.com/alexhaio/ha-publish-workflow
  * Description:       Capability-based publish workflow that restricts specific categories/terms and triggers review notification emails.
- * Version:           1.7.1
+ * Version:           1.7.2
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            Alexander Hacker
@@ -21,7 +21,7 @@ namespace ha\publish_workflow;
 defined( 'ABSPATH' ) || exit;
 
 if ( ! defined( 'HA_PUBLISH_WORKFLOW_VERSION' ) ) {
-	define( 'HA_PUBLISH_WORKFLOW_VERSION', '1.7.1' );
+	define( 'HA_PUBLISH_WORKFLOW_VERSION', '1.7.2' );
 }
 
 if ( ! defined( 'HA_PUBLISH_WORKFLOW_FILE' ) ) {

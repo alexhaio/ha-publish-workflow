@@ -4,7 +4,7 @@ Tags: workflow, editorial, publishing, capabilities, notifications
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.7.1
+Stable tag: 1.7.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.txt
 
@@ -29,6 +29,10 @@ Features:
 3. Configure rules under Settings -> Publish Workflow.
 
 == Changelog ==
+
+= 1.7.2 =
+* Enhancement: Add direct Settings action link on the WordPress Plugins overview page (`plugin_action_links`).
+* Enhancement: Load bundled textdomain on `init` and include complete German (`de_DE` & `de_DE_formal`) `.po`, `.mo`, and `.l10n.php` translations.
 
 = 1.7.1 =
 * Enhancement: Replace plain select dropdowns in Publish Workflow Settings with searchable, keyboard-accessible comboboxes for both Terms and Capabilities.

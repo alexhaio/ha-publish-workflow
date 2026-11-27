@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-3.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: HA Publish Workflow 1.7.1\n"
+"Project-Id-Version: HA Publish Workflow 1.7.2\n"
 "Report-Msgid-Bugs-To: https://github.com/alexhaio/ha-publish-workflow/issues\n"
 "POT-Creation-Date: 2026-11-27 11:00+0100\n"
 "MIME-Version: 1.0\n"
