@@ -1,0 +1,10 @@
+.git
+.github
+.gitignore
+.distignore
+.DS_Store
+Thumbs.db
+tests
+*.log
+*.tmp
+*.bak
