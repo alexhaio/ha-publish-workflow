@@ -1,6 +1,6 @@
 <?php
 return array(
-	'project-id-version' => 'HA Publish Workflow 1.7.2',
+	'project-id-version' => 'HA Publish Workflow 1.7.3',
 	'language' => 'de_DE_formal',
 	'mime-version' => '1.0',
 	'content-type' => 'text/plain; charset=UTF-8',
